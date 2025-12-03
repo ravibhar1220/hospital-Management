@@ -1,0 +1,145 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "555-0101",
+      "dob": "1990-01-15",
+      "gender": "M",
+      "address": "123 Main St, Anytown"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "555-0102",
+      "dob": "1985-05-20",
+      "gender": "F",
+      "address": "456 Oak Ave, Somewhere"
+    },
+    {
+      "id": 3,
+      "name": "Michael Johnson",
+      "email": "michael@example.com",
+      "phone": "555-0103",
+      "dob": "1992-08-10",
+      "gender": "M",
+      "address": "789 Pine Rd, Elsewhere"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Williams",
+      "email": "sarah@hospital.com",
+      "phone": "555-0201",
+      "department": "Cardiology",
+      "qualification": "MD",
+      "experience": 10
+    },
+    {
+      "id": 2,
+      "name": "Dr. Michael Chen",
+      "email": "michael.chen@hospital.com",
+      "phone": "555-0202",
+      "department": "Pediatrics",
+      "qualification": "MD",
+      "experience": 8
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Davis",
+      "email": "emily@hospital.com",
+      "phone": "555-0203",
+      "department": "Neurology",
+      "qualification": "MD, PhD",
+      "experience": 12
+    },
+    {
+      "id": 4,
+      "name": "Dr. James Wilson",
+      "email": "james@hospital.com",
+      "phone": "555-0204",
+      "department": "Orthopedics",
+      "qualification": "MD",
+      "experience": 7
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "John Doe",
+      "doctorName": "Dr. Sarah Williams",
+      "date": "2025-12-05",
+      "time": "10:00",
+      "reason": "Regular checkup",
+      "status": "Scheduled"
+    },
+    {
+      "id": 2,
+      "patientName": "Jane Smith",
+      "doctorName": "Dr. Michael Chen",
+      "date": "2025-12-06",
+      "time": "14:30",
+      "reason": "Follow-up consultation",
+      "status": "Scheduled"
+    },
+    {
+      "id": 3,
+      "patientName": "Michael Johnson",
+      "doctorName": "Dr. Emily Davis",
+      "date": "2025-12-07",
+      "time": "09:00",
+      "reason": "Headache treatment",
+      "status": "Completed"
+    },
+    {
+      "id": 4,
+      "patientName": "Jane Smith",
+      "doctorName": "Dr. James Wilson",
+      "date": "2025-12-04",
+      "time": "15:00",
+      "reason": "Knee pain assessment",
+      "status": "Cancelled"
+    }
+  ],
+  "billing": [
+    {
+      "id": 1,
+      "patientName": "John Doe",
+      "amount": 5000,
+      "date": "2025-11-25",
+      "status": "Paid",
+      "invoiceNo": "INV-001",
+      "description": "Consultation + EKG"
+    },
+    {
+      "id": 2,
+      "patientName": "Jane Smith",
+      "amount": 3500,
+      "date": "2025-12-01",
+      "status": "Pending",
+      "invoiceNo": "INV-002",
+      "description": "Pediatric consultation"
+    },
+    {
+      "id": 3,
+      "patientName": "Michael Johnson",
+      "amount": 2000,
+      "date": "2025-12-03",
+      "status": "Paid",
+      "invoiceNo": "INV-003",
+      "description": "Neurology assessment"
+    },
+    {
+      "id": 4,
+      "patientName": "Jane Smith",
+      "amount": 1500,
+      "date": "2025-12-02",
+      "status": "Pending",
+      "invoiceNo": "INV-004",
+      "description": "Orthopedic consultation"
+    }
+  ]
+}
